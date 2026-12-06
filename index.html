@@ -5,58 +5,109 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Qadah Games – Free mobile games</title>
 <meta name="description" content="Free mobile games for Android and iPhone by Mohammed Qadah: Dome Command, Neon Chase, PartyMix, One Line Puzzle, Squeaky Scope and Henhouse Hustle.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#3b4fe0">
 <style>
   :root{color-scheme:light dark}
   body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:#f4f6fb;color:#16202f}
-  header{text-align:center;padding:48px 16px 16px}
-  h1{margin:0;font-size:30px}
-  header p{margin:.4em 0 0;color:#5a6577}
-  main{max-width:920px;margin:0 auto;padding:16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
-  a.card{display:flex;gap:14px;align-items:flex-start;padding:16px;border-radius:18px;background:#fff;color:inherit;text-decoration:none;box-shadow:0 2px 10px rgba(20,30,60,.08);transition:transform .15s,box-shadow .15s}
-  a.card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(20,30,60,.14)}
-  a.card img{width:64px;height:64px;border-radius:15px;flex:none;object-fit:cover;background:#e8ecf3}
+  header{text-align:center;padding:44px 16px 12px}
+  header img{width:72px;height:72px;border-radius:17px;box-shadow:0 6px 18px rgba(59,79,224,.3)}
+  h1{margin:12px 0 0;font-size:30px}
+  header p{margin:.3em 0 0;color:#5a6577}
+  main{max-width:960px;margin:0 auto;padding:16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+  .card{display:flex;flex-direction:column;padding:16px;border-radius:18px;background:#fff;box-shadow:0 2px 10px rgba(20,30,60,.08)}
+  .top{display:flex;gap:14px;align-items:flex-start;color:inherit;text-decoration:none;flex:1}
+  .top img{width:64px;height:64px;border-radius:15px;flex:none;object-fit:cover;background:#e8ecf3}
+  .top:hover h2{text-decoration:underline}
   h2{margin:0 0 4px;font-size:18px}
-  a.card p{margin:0;font-size:14px;color:#5a6577}
-  footer{text-align:center;padding:32px 16px 48px;font-size:14px;color:#5a6577}
+  .top p{margin:0;font-size:14px;color:#5a6577}
+  .dl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  .dl a,.dl span{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:10px;font-size:13px;font-weight:600;text-decoration:none;white-space:nowrap}
+  .dl a{background:#16202f;color:#fff}
+  .dl a:hover{background:#2f3d55}
+  .dl svg{width:16px;height:16px;fill:currentColor}
+  .dl span{background:#e8ecf3;color:#5a6577;font-weight:500}
+  footer{text-align:center;padding:28px 16px 48px;font-size:14px;color:#5a6577}
   footer a{color:inherit}
   @media (prefers-color-scheme:dark){
     body{background:#0e1320;color:#e8edf7}
-    header p,a.card p,footer{color:#9aa6bb}
-    a.card{background:#182033;box-shadow:none}
-    a.card img{background:#222b40}
+    header p,.top p,footer{color:#9aa6bb}
+    .card{background:#182033;box-shadow:none}
+    .top img{background:#222b40}
+    .dl a{background:#e8edf7;color:#0e1320}
+    .dl a:hover{background:#c9d2e3}
+    .dl span{background:#222b40;color:#9aa6bb}
   }
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="gp" viewBox="0 0 24 24"><path d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1zm11 11.4 2.5 2.6-11.2 6.4 8.7-9zm0-2.4-8.7-9 11.2 6.4-2.5 2.6zm3.5 1.2 3.1-1.8c.9-.5.9-1.9 0-2.4l-3.1-1.8L15.4 12l2.7 2.8 3.1-1.8c.9-.5.9-1.9 0-2.4"/></symbol>
+  <symbol id="ap" viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.2 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></symbol>
+</svg>
 <header>
+  <img src="icon-192.png" alt="">
   <h1>Qadah Games</h1>
   <p>Free mobile games for Android and iPhone</p>
 </header>
 <main>
-  <a class="card" href="https://qadah.github.io/dome-command-site/">
-    <img src="https://qadah.github.io/dome-command-site/icon.png" alt="">
-    <div><h2>Dome Command: Sky Defense</h2><p>Command the city's air defense: read the radar, intercept threats and save ammo.</p></div>
-  </a>
-  <a class="card" href="https://neonchase.app/">
-    <img src="https://neonchase.app/icons/icon-192.png" alt="">
-    <div><h2>Neon Chase: Police Escape</h2><p>An endless police chase in a neon city: dodge traffic, hit the nitro and escape.</p></div>
-  </a>
-  <a class="card" href="https://partymix.app/">
-    <img src="https://partymix.app/icons/Icon-512.png" alt="">
-    <div><h2>PartyMix: Party Game</h2><p>One phone for the whole group: trivia, "who's most likely", this-or-that, challenges and conversation starters.</p></div>
-  </a>
-  <a class="card" href="https://qadah.github.io/one-line-puzzle-site/">
-    <img src="https://qadah.github.io/one-line-puzzle-site/icon.png" alt="">
-    <div><h2>One Line Puzzle: Animation</h2><p>Draw each picture in one line without lifting your finger, and watch it come alive.</p></div>
-  </a>
-  <a class="card" href="https://qadah.github.io/squeaky-scope-site/">
-    <img src="https://qadah.github.io/squeaky-scope-site/icon.png" alt="">
-    <div><h2>Squeaky Scope</h2><p>Snipe sneaky cartoon mice in endless levels and upgrade your scope. For kids and families.</p></div>
-  </a>
-  <a class="card" href="https://qadah.github.io/henhouse-hustle-site/">
-    <img src="https://qadah.github.io/henhouse-hustle-site/icon.png" alt="">
-    <div><h2>Henhouse Hustle</h2><p>The hens are laying! Move the basket and catch every egg before it breaks. For kids and families.</p></div>
-  </a>
+  <div class="card">
+    <a class="top" href="https://qadah.github.io/dome-command-site/">
+      <img src="https://qadah.github.io/dome-command-site/icon.png" alt="">
+      <div><h2>Dome Command: Sky Defense</h2><p>Command the city's air defense: read the radar, intercept threats and save ammo.</p></div>
+    </a>
+    <div class="dl">
+      <a href="https://play.google.com/store/apps/details?id=com.domecommand.game"><svg><use href="#gp"/></svg>Google Play</a>
+      <span>App Store: coming soon</span>
+    </div>
+  </div>
+  <div class="card">
+    <a class="top" href="https://neonchase.app/">
+      <img src="https://neonchase.app/icons/icon-192.png" alt="">
+      <div><h2>Neon Chase: Police Escape</h2><p>An endless police chase in a neon city: dodge traffic, hit the nitro and escape.</p></div>
+    </a>
+    <div class="dl">
+      <a href="https://play.google.com/store/apps/details?id=app.neonchase.game"><svg><use href="#gp"/></svg>Google Play</a>
+      <a href="https://apps.apple.com/app/id6824602005"><svg><use href="#ap"/></svg>App Store</a>
+    </div>
+  </div>
+  <div class="card">
+    <a class="top" href="https://partymix.app/">
+      <img src="https://partymix.app/icons/Icon-512.png" alt="">
+      <div><h2>PartyMix: Party Game</h2><p>One phone for the whole group: trivia, "who's most likely", this-or-that, challenges and conversation starters.</p></div>
+    </a>
+    <div class="dl">
+      <a href="https://play.google.com/store/apps/details?id=com.partymix.game"><svg><use href="#gp"/></svg>Google Play</a>
+      <a href="https://apps.apple.com/app/id6824622029"><svg><use href="#ap"/></svg>App Store</a>
+    </div>
+  </div>
+  <div class="card">
+    <a class="top" href="https://qadah.github.io/one-line-puzzle-site/">
+      <img src="https://qadah.github.io/one-line-puzzle-site/icon.png" alt="">
+      <div><h2>One Line Puzzle: Animation</h2><p>Draw each picture in one line without lifting your finger, and watch it come alive.</p></div>
+    </a>
+    <div class="dl">
+      <a href="https://play.google.com/store/apps/details?id=app.onelinepuzzle.game"><svg><use href="#gp"/></svg>Google Play</a>
+      <span>App Store: coming soon</span>
+    </div>
+  </div>
+  <div class="card">
+    <a class="top" href="https://qadah.github.io/squeaky-scope-site/">
+      <img src="https://qadah.github.io/squeaky-scope-site/icon.png" alt="">
+      <div><h2>Squeaky Scope</h2><p>Snipe sneaky cartoon mice in endless levels and upgrade your scope. For kids and families.</p></div>
+    </a>
+    <div class="dl"><span>Coming soon</span></div>
+  </div>
+  <div class="card">
+    <a class="top" href="https://qadah.github.io/henhouse-hustle-site/">
+      <img src="https://qadah.github.io/henhouse-hustle-site/icon.png" alt="">
+      <div><h2>Henhouse Hustle</h2><p>The hens are laying! Move the basket and catch every egg before it breaks. For kids and families.</p></div>
+    </a>
+    <div class="dl"><span>Coming soon</span></div>
+  </div>
 </main>
 <footer>
   Each game's page has its support and privacy policy links.<br>
