@@ -17,7 +17,7 @@
   header img{width:72px;height:72px;border-radius:17px;box-shadow:0 6px 18px rgba(59,79,224,.3)}
   h1{margin:12px 0 0;font-size:30px}
   header p{margin:.3em 0 0;color:#5a6577}
-  main{max-width:960px;margin:0 auto;padding:16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+  main,.grid{max-width:960px;margin:0 auto;padding:16px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
   .card{display:flex;flex-direction:column;padding:16px;border-radius:18px;background:#fff;box-shadow:0 2px 10px rgba(20,30,60,.08)}
   .top{display:flex;gap:14px;align-items:flex-start;color:inherit;text-decoration:none;flex:1}
   .top img{width:64px;height:64px;border-radius:15px;flex:none;object-fit:cover;background:#e8ecf3}
@@ -30,6 +30,7 @@
   .dl a:hover{background:#2f3d55}
   .dl svg{width:16px;height:16px;fill:currentColor}
   .dl span{background:#e8ecf3;color:#5a6577;font-weight:500}
+  .more{max-width:960px;margin:20px auto 0;padding:0 16px;font-size:20px}
   footer{text-align:center;padding:28px 16px 48px;font-size:14px;color:#5a6577}
   footer a{color:inherit}
   @media (prefers-color-scheme:dark){
@@ -115,6 +116,18 @@
     </div>
   </div>
 </main>
+<h2 class="more" id="more-apps">More apps</h2>
+<section class="grid" aria-labelledby="more-apps">
+  <div class="card">
+    <a class="top" href="https://vinfo.co.il/">
+      <img src="https://vinfo.co.il/icon.png" alt="">
+      <div><h2>vinfo</h2><p>Look up any Israeli vehicle by its plate number: ownership history, mileage, open recalls and annual test. In Hebrew.</p></div>
+    </a>
+    <div class="dl">
+      <a href="https://play.google.com/store/apps/details?id=il.co.vinfo"><svg><use href="#gp"/></svg>Google Play</a>
+    </div>
+  </div>
+</section>
 <footer>
   Each game's page has its support and privacy policy links.<br>
   Contact: <a href="mailto:qadah.app@gmail.com">qadah.app@gmail.com</a>
